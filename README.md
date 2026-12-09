@@ -16,13 +16,25 @@ IQON — Sistem ve Klavye Kontrol Merkezi<br>
 Sadece klavye ışığı fonksiyonu clevo-monster bilgisayarlar için çalışmaktadır diğer fonksiyonlar standart tüm bilgisayarlarda kullanılabilir.<br>
 Hata bildirimlerinizi, yorum ve tavsiyelerinizi bekliyorum.<br>
 -Windows açılırken uygulama otomatik açılmaz ise ayarlardan bir kere windows ile başlat seçeneğini aç kapa yapmanız yeterli olur.<br>
-Ana Ekran
+
+###**Görüntüler**<br>
+
+<p align="center">Ana Ekran</p>
+
 ![Ana Ekran](Screenshots/HomePage.png)<br>
-KeyboardRGB
+
+<p align="center">KeyboardRGB</p>
+
 ![KeyboardRGB](Screenshots/KeyboardRGB.png)<br>
-Bakım
+
+<p align="center">Bakım</p>
+
 ![Maintenance](Screenshots/Maintenance.png)<br>
-Sistem
+
+<p align="center">Sistem</p>
+
 ![System](Screenshots/System.png)<br>
-Güncellemeler
+
+<p align="center">Güncellemeler</p>
+
 ![Updates](Screenshots/Updates.png)<br>
