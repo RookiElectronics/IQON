@@ -17,7 +17,7 @@ Sadece klavye ışığı fonksiyonu clevo-monster bilgisayarlar için çalışma
 Hata bildirimlerinizi, yorum ve tavsiyelerinizi bekliyorum.<br>
 -Windows açılırken uygulama otomatik açılmaz ise ayarlardan bir kere windows ile başlat seçeneğini aç kapa yapmanız yeterli olur.<br>
 
-###**Görüntüler**<br>
+### **Görüntüler**<br>
 
 <p align="center">Ana Ekran</p>
 
